@@ -1,0 +1,47 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+.navbar{
+  display:flex;
+  justify-content: space-between;
+  padding: 50px 8%;
+
+}
+
+.navbar h2{
+  color:rgb(50,50,250)
+}
+
+.links{
+  display:flex;
+  gap:10px;
+}
+
+.links a{
+  text-decoration: none;
+  color:blueviolet;
+}
+
+button{
+  border:none;
+  border-radius:10px;
+  padding:10px;
+  background-color: beige;
+  color:black;
+}
+
+.hero{
+  padding: 70px 8%;
+}
+
+.hero h2{
+  margin-bottom: 20px;
+}
+
+.hero p{
+  margin-bottom: 20px;
+  font-size: xx-large;
+}
